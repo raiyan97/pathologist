@@ -7,6 +7,16 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0408605E2E3A590D003713E7 /* Allura-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 040860582E3A590D003713E7 /* Allura-Regular.ttf */; };
+		0408605F2E3A590D003713E7 /* RobotoSlab-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0408605B2E3A590D003713E7 /* RobotoSlab-Medium.ttf */; };
+		040860602E3A590D003713E7 /* OpenSans-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 040860592E3A590D003713E7 /* OpenSans-Italic.ttf */; };
+		040860612E3A590D003713E7 /* RobotoSlab-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0408605C2E3A590D003713E7 /* RobotoSlab-Regular.ttf */; };
+		040860622E3A590D003713E7 /* RobotoSlab-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0408605A2E3A590D003713E7 /* RobotoSlab-Bold.ttf */; };
+		040860632E3A590D003713E7 /* RobotoSlab-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0408605D2E3A590D003713E7 /* RobotoSlab-SemiBold.ttf */; };
+		040860682E3A66A0003713E7 /* Nunito-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 040860642E3A66A0003713E7 /* Nunito-Bold.ttf */; };
+		040860692E3A66A0003713E7 /* Nunito-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 040860672E3A66A0003713E7 /* Nunito-SemiBold.ttf */; };
+		0408606A2E3A66A0003713E7 /* Nunito-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 040860662E3A66A0003713E7 /* Nunito-Regular.ttf */; };
+		0408606B2E3A66A0003713E7 /* Nunito-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 040860652E3A66A0003713E7 /* Nunito-Medium.ttf */; };
 		0C80B921A6F3F58F76C31292 /* libPods-pathologist.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-pathologist.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		4A58C1CD2B160FDBF94D4C78 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
@@ -15,6 +25,16 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		040860582E3A590D003713E7 /* Allura-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Allura-Regular.ttf"; sourceTree = "<group>"; };
+		040860592E3A590D003713E7 /* OpenSans-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "OpenSans-Italic.ttf"; sourceTree = "<group>"; };
+		0408605A2E3A590D003713E7 /* RobotoSlab-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "RobotoSlab-Bold.ttf"; sourceTree = "<group>"; };
+		0408605B2E3A590D003713E7 /* RobotoSlab-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "RobotoSlab-Medium.ttf"; sourceTree = "<group>"; };
+		0408605C2E3A590D003713E7 /* RobotoSlab-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "RobotoSlab-Regular.ttf"; sourceTree = "<group>"; };
+		0408605D2E3A590D003713E7 /* RobotoSlab-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "RobotoSlab-SemiBold.ttf"; sourceTree = "<group>"; };
+		040860642E3A66A0003713E7 /* Nunito-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Nunito-Bold.ttf"; sourceTree = "<group>"; };
+		040860652E3A66A0003713E7 /* Nunito-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Nunito-Medium.ttf"; sourceTree = "<group>"; };
+		040860662E3A66A0003713E7 /* Nunito-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Nunito-Regular.ttf"; sourceTree = "<group>"; };
+		040860672E3A66A0003713E7 /* Nunito-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Nunito-SemiBold.ttf"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* pathologist.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = pathologist.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = pathologist/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = pathologist/Info.plist; sourceTree = "<group>"; };
@@ -39,6 +59,23 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		040860572E3A5856003713E7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				040860642E3A66A0003713E7 /* Nunito-Bold.ttf */,
+				040860652E3A66A0003713E7 /* Nunito-Medium.ttf */,
+				040860662E3A66A0003713E7 /* Nunito-Regular.ttf */,
+				040860672E3A66A0003713E7 /* Nunito-SemiBold.ttf */,
+				040860582E3A590D003713E7 /* Allura-Regular.ttf */,
+				040860592E3A590D003713E7 /* OpenSans-Italic.ttf */,
+				0408605A2E3A590D003713E7 /* RobotoSlab-Bold.ttf */,
+				0408605B2E3A590D003713E7 /* RobotoSlab-Medium.ttf */,
+				0408605C2E3A590D003713E7 /* RobotoSlab-Regular.ttf */,
+				0408605D2E3A590D003713E7 /* RobotoSlab-SemiBold.ttf */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
 		13B07FAE1A68108700A75B9A /* pathologist */ = {
 			isa = PBXGroup;
 			children = (
@@ -70,6 +107,7 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
+				040860572E3A5856003713E7 /* Resources */,
 				13B07FAE1A68108700A75B9A /* pathologist */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				83CBBA001A601CBA00E9B192 /* Products */,
@@ -160,7 +198,17 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				040860682E3A66A0003713E7 /* Nunito-Bold.ttf in Resources */,
+				040860692E3A66A0003713E7 /* Nunito-SemiBold.ttf in Resources */,
+				0408606A2E3A66A0003713E7 /* Nunito-Regular.ttf in Resources */,
+				0408606B2E3A66A0003713E7 /* Nunito-Medium.ttf in Resources */,
 				4A58C1CD2B160FDBF94D4C78 /* PrivacyInfo.xcprivacy in Resources */,
+				0408605E2E3A590D003713E7 /* Allura-Regular.ttf in Resources */,
+				0408605F2E3A590D003713E7 /* RobotoSlab-Medium.ttf in Resources */,
+				040860602E3A590D003713E7 /* OpenSans-Italic.ttf in Resources */,
+				040860612E3A590D003713E7 /* RobotoSlab-Regular.ttf in Resources */,
+				040860622E3A590D003713E7 /* RobotoSlab-Bold.ttf in Resources */,
+				040860632E3A590D003713E7 /* RobotoSlab-SemiBold.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
